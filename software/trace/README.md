@@ -6,7 +6,7 @@ QNOID Trace is operational on dedicated cloud infrastructure, collecting and ana
 
 - [Live Trace dashboard](https://qnoid.org/parano1d/trace/)
 - [Verified public Trace statistics (JSON)](https://live.qnoid.org/trace/status.json)
-- [Current dashboard release · v1.0.8](../../releases/dashboard-v1.0.8/README.md)
+- [Current dashboard release · v1.0.9](../../releases/dashboard-v1.0.9/README.md)
 - [Cloud deployment release](../../releases/dashboard-v1.0.7/README.md)
 - [Parano1d research and infrastructure](https://qnoid.org/parano1d/)
 - [Public infrastructure](../../infrastructure/README.md)
