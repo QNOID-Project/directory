@@ -2,8 +2,11 @@
 
 # QNOID Trace
 
-Explore collection research through the public Parano1d dashboard. Local cache data and wallet investigation files stay outside this guide.
+QNOID Trace is operational on dedicated cloud infrastructure, collecting and analysing recorded Parano1d blockchain and NFT collection data. Collection monitoring runs every two minutes, with automated historical and live archive reconciliation every four hours. The public dashboard reports verified aggregate statistics. Full public interactive collection analysis and wallet investigation tools still require software integration. Private cache data, raw databases and wallet investigation files stay outside this guide.
 
+- [Live Trace dashboard](https://qnoid.org/parano1d/trace/)
+- [Verified public Trace statistics (JSON)](https://live.qnoid.org/trace/status.json)
+- [Cloud deployment release](../../releases/dashboard-v1.0.7/README.md)
 - [Parano1d research and infrastructure](https://qnoid.org/parano1d/)
 - [Public infrastructure](../../infrastructure/README.md)
 

@@ -2,11 +2,12 @@
 
 # Infrastructure
 
-Public status and collection research are available through the dashboard.
+The native node, Permanode and native evidence archive run continuously on dedicated cloud infrastructure. Collection monitoring runs every two minutes; verified historical and live archive reconciliation runs every four hours. Public statistics are available through the dashboard.
 
 - [Permanode](permanode/README.md)
 - [QNOID Trace](../software/trace/README.md)
 - [Parano1d research and infrastructure](https://qnoid.org/parano1d/)
+- [Cloud deployment release · dashboard v1.0.7](../releases/dashboard-v1.0.7/README.md)
 
 ---
 
