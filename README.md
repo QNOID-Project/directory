@@ -25,6 +25,7 @@ QNOID Permanode and QNOID Trace now operate on dedicated cloud infrastructure. T
 
 - [Permanode · live blockchain recording](https://qnoid.org/permanode/)
 - [QNOID Trace · collection intelligence](https://qnoid.org/parano1d/trace/)
+- [Current dashboard v1.0.9 · transaction summary archive scope](releases/dashboard-v1.0.9/README.md)
 - [Dashboard v1.0.8 · live transaction summaries](releases/dashboard-v1.0.8/README.md)
 - [Dashboard v1.0.7 · cloud deployment](releases/dashboard-v1.0.7/README.md)
 
