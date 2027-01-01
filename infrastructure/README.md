@@ -7,7 +7,7 @@ The native node, Permanode and native evidence archive run continuously on dedic
 - [Permanode](permanode/README.md)
 - [QNOID Trace](../software/trace/README.md)
 - [Parano1d research and infrastructure](https://qnoid.org/parano1d/)
-- [Current dashboard release · v1.0.8](../releases/dashboard-v1.0.8/README.md)
+- [Current dashboard release · v1.0.9](../releases/dashboard-v1.0.9/README.md)
 - [Cloud deployment release · dashboard v1.0.7](../releases/dashboard-v1.0.7/README.md)
 
 ---
